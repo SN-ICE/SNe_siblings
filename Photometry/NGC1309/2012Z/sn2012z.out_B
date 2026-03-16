@@ -1,0 +1,41 @@
+SN: sn2012z
+Filter: B
+Npoints:           37
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55961.50000    14.827     0.023  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55964.50000    14.735     0.026  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55965.40000    14.922     0.012  Landolt            MSI             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55965.40000    14.832     0.049  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.40000    14.741     0.008  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55968.40000    14.790     0.021  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55969.50000    14.824     0.022  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55971.50000    14.942     0.026  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55974.40000    15.264     0.037  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55975.50000    15.396     0.030  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55976.40000    15.524     0.026  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    15.653     0.030  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55979.40000    15.844     0.019  Landolt            MSI             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55980.50000    16.171     0.382  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55983.40000    16.690     0.039  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55983.70000    16.621     0.010  Landolt       Kottamia             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55984.40000    16.774     0.044  Landolt         HOWPol             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55985.70000    16.909     0.030  Landolt       Kottamia             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56223.40000    22.062     0.070  Landolt          FOCAS             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55955.17000    18.193     0.088  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55957.15000    16.314     0.069  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55959.12000    15.606     0.032  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55961.12000    15.198     0.032  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55962.11000    15.037     0.028  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55963.12000    14.916     0.027  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55966.11000    14.854     0.035  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55974.12000    15.228     0.035  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55978.12000    15.581     0.078  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55980.12000    15.966     0.041  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55982.13000    16.198     0.040  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55990.13000    16.978     0.103  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55991.13000    17.037     0.069  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55992.15000    17.188     0.123  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55995.15000    17.425     0.137  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    55996.14000    17.318     0.071  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    56135.48000    19.198     0.694  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    56197.54000    19.480     0.530  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S

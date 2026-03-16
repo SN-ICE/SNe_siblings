@@ -1,0 +1,16 @@
+SN: sn2005kc
+Filter: i_Keplercam
+Npoints:  12
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+53689.110 16.364 0.022    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53692.092 16.026 0.027    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53696.149 15.932 0.022    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53697.114 15.993 0.022    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53699.074 16.058 0.019    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53707.178 16.460 0.023    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53713.100 16.708 0.028    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53713.126 16.743 0.031    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53714.135 16.628 0.022    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53724.130 16.515 0.023    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53729.097 16.765 0.024    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H
+53731.118 16.828 0.040    AB FLWO1.2m   Keplercam  Hicken et al. : 2009arXiv0901.4787H

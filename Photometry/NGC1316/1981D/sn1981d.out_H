@@ -1,0 +1,12 @@
+SN: sn1981d
+Filter: H
+Npoints:            8
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    44683.00000  13.410   0.030  Landolt             --             --                              Elias et al. 1981,1985
+    44685.00000  13.450   0.020  Landolt             --             --                              Elias et al. 1981,1985
+    44686.00000  13.560   0.020  Landolt             --             --                              Elias et al. 1981,1985
+    44687.00000  13.560   0.020  Landolt             --             --                              Elias et al. 1981,1985
+    44688.00000  13.590   0.030  Landolt             --             --                              Elias et al. 1981,1985
+    44693.00000  13.280   0.030  Landolt             --             --                              Elias et al. 1981,1985
+    44695.00000  13.220   0.030  Landolt             --             --                              Elias et al. 1981,1985
+    44953.20000  18.760   0.200  Landolt             --             --                            Elias et al. (1983)

@@ -1,0 +1,6 @@
+SN: sn2008fv
+Filter: U
+Npoints:           2
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 54755.330    14.89      0.07   Landolt   M70   --   Tsvetkov et al. 2010
+ 54759.660    14.97      0.08   Landolt   S50   --   Tsvetkov et al. 2010

@@ -1,0 +1,22 @@
+SN: sn2006mr
+Filter: H_retrocam
+Npoints:  18
+MJD       Mag    DMag  magsys  Telescope  Detector   Source   
+54047.191   14.591    0.019   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54053.301   13.948    0.015   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54053.309   13.929    0.013   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54057.148   13.944    0.014   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54057.160   13.928    0.015   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54063.281   14.434    0.017   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54067.289   14.986    0.019   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54070.281   15.447    0.032   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54072.219   15.616    0.031   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54090.129   16.901    0.056   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54093.191   16.954    0.075   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54103.199   17.425    0.116   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54107.109   17.669    0.118   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54049.219   14.425    0.130   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54049.230   14.409    0.130   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54073.250   15.712    0.061   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54073.250   15.666    0.061   Landolt   Swope-1m   Retrocam   CSPI-DR3
+54137.129   18.989    0.156   Landolt   Swope-1m   Retrocam   CSPI-DR3

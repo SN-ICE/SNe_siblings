@@ -1,0 +1,17 @@
+SN: sn2008gl
+Filter: B
+Npoints:           13
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    54764.34000    17.087     0.035  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54765.03000    17.013     0.015  Landolt        nickel1             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54766.26000    16.998     0.046  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54773.38000    17.220     0.073  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54775.39000    17.411     0.048  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54777.27000    17.655     0.066  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54783.94000    18.528     0.155  Landolt        nickel1             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54786.08000    18.853     0.497  Landolt        nickel1             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54786.23000    18.915     0.134  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54787.93000    18.977     0.037  Landolt        nickel1             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54811.92000    21.037     0.476  Landolt        nickel1             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54833.13000    20.753     0.527  Landolt          kait4             --            Stahl et al. (2019): 2019MNRAS.490.3882S
+    54843.88000    21.187     0.482  Landolt        nickel1             --            Stahl et al. (2019): 2019MNRAS.490.3882S

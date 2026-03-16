@@ -1,0 +1,25 @@
+SN: sn2008fv
+Filter: B
+Npoints:           21
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 54745.500    14.76      0.05   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54754.500    14.61      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54755.330    14.89      0.03   Landolt   M70   --   Tsvetkov et al. 2010
+ 54755.500    14.87      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54759.660    15.03      0.03   Landolt   S50   --   Tsvetkov et al. 2010
+ 54760.500    15.25      0.05   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54761.500    15.35      0.09   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54769.500    16.01      0.04   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54779.500    16.95      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54779.560    16.88      0.04   Landolt   C50   --   Tsvetkov et al. 2010
+ 54780.490    17.00      0.04   Landolt   C60   --   Tsvetkov et al. 2010
+ 54780.500    17.01      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54781.590    17.13      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54782.410    17.05      0.04   Landolt   C60   --   Tsvetkov et al. 2010
+ 54783.550    17.17      0.05   Landolt   C60   --   Tsvetkov et al. 2010
+ 54784.490    17.25      0.07   Landolt   C60   --   Tsvetkov et al. 2010
+ 54786.420    17.20      0.06   Landolt   C60   --   Tsvetkov et al. 2010
+ 54788.500    17.42      0.09   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54795.360    17.67      0.04   Landolt   C60   --   Tsvetkov et al. 2010
+ 54796.480    17.53      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54807.500    17.72      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012

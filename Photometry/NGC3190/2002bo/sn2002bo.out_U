@@ -1,0 +1,32 @@
+SN: sn2002bo
+Filter: U
+Npoints: 28
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+52344.24715  16.292   0.041  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52345.170 16.295 0.100 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52345.31095  15.873   0.044  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52346.180 15.806 0.100 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52346.21294  15.281   0.044  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52348.11669  14.689   0.030  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52350.060 14.454 0.100 Landolt CTIO0.9m   CT0.9Tek   Krisciunas et al. : 2004AJ....128.3034K
+52350.160 14.702 0.100 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52354.150 14.218 0.081 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52358.140 14.313 0.099 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52360.150 14.521 0.074 Landolt CTIO1.5m   None       Krisciunas et al. : 2004AJ....128.3034K
+52361.160 14.582 0.074 Landolt CTIO1.5m   None       Krisciunas et al. : 2004AJ....128.3034K
+52362.120 14.730 0.073 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52366.120 15.180 0.069 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52369.23924  15.269   0.038  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52370.050 15.708 0.098 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52373.100 15.989 0.064 Landolt CTIO0.9m   CT0.9Tek   Krisciunas et al. : 2004AJ....128.3034K
+52373.25906  15.861   0.046  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52376.080 16.563 0.114 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52377.15575  16.257   0.039  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52378.13440  16.444   0.045  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52381.080 17.063 0.157 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52382.23057  16.793   0.044  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52385.070 17.432 0.249 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52389.080 17.436 0.215 Landolt YALO       ANDICAM_Y  Krisciunas et al. : 2004AJ....128.3034K
+52397.12848  17.612   0.047  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52412.17391  17.809   0.044  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52435.18381  18.280   0.063  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H

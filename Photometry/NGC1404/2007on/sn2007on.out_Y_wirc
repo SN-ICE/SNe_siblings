@@ -1,0 +1,23 @@
+SN: sn2007on
+Filter: Y_wirc
+Npoints:  19
+MJD       Mag    DMag  magsys  Telescope  Detector   Source   
+54421.250   13.435    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54421.262   13.438    0.027   Landolt   DuPont   WIRC   CSPI-DR3
+54422.340   13.481    0.025   Landolt   DuPont   WIRC   CSPI-DR3
+54422.352   13.511    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54423.262   13.546    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54423.262   13.559    0.027   Landolt   DuPont   WIRC   CSPI-DR3
+54425.270   13.672    0.025   Landolt   DuPont   WIRC   CSPI-DR3
+54425.281   13.672    0.025   Landolt   DuPont   WIRC   CSPI-DR3
+54426.289   13.696    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54426.301   13.720    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54427.230   13.704    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54427.230   13.676    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54428.230   13.684    0.025   Landolt   DuPont   WIRC   CSPI-DR3
+54428.230   13.710    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54456.160   14.388    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54457.230   14.459    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54457.230   14.482    0.026   Landolt   DuPont   WIRC   CSPI-DR3
+54468.172   15.142    0.027   Landolt   DuPont   WIRC   CSPI-DR3
+54468.172   15.138    0.026   Landolt   DuPont   WIRC   CSPI-DR3

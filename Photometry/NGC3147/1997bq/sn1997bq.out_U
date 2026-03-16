@@ -1,0 +1,15 @@
+SN: sn1997bq
+Filter: U
+Npoints: 11
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+50548.310 14.971 0.042 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50549.320 14.735 0.043 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50550.200 14.551 0.070 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50551.330 14.451 0.044 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50568.160 15.323 0.046 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50570.260 15.650 0.039 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50573.200 16.078 0.041 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50575.180 16.380 0.038 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50582.280 17.162 0.089 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50600.220 17.968 0.045 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   
+50609.160 18.047 0.054 Landolt FLWO1.2m   AndyCam    Jha et al. : 2006AJ....131..527J   

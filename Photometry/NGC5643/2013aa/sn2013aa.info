@@ -1,0 +1,21 @@
+Name: sn2013aa
+Type: Ia
+Zhel:     0.0039990000
+Redshift_error:    7.0000000e-06
+Zcmb:     0.0046680000
+Ra:        218.14117
+Dec:       -44.224389
+Epoch: 2000
+E(B-V)_MW: 0.145800
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 5643
+Host_type: SAB(rs)c
+Distance(m-M):        30.250000
+Distance_error(m-M):       0.44000000
+Distance_method: NED
+Offset(deg):      0.054024712
+Major_diameter(arcmin):        4.6000000
+Minor_diameter(arcmin):        4.0000000
+E(B-V)_MW_ERR: 0.00150000
+Host_ra:       218.16977
+Host_dec:      -44.174406

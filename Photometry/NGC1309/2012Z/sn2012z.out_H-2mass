@@ -1,0 +1,97 @@
+SN: sn2012z
+Filter: H-2mass
+Npoints:           93
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55960.40000    15.334    15.081  Landolt            NIC             --                              Yamanaka et al. 2015: 
+    55961.40000    15.079    14.684  Landolt            NIC             --                              Yamanaka et al. 2015: 
+    55961.40000    15.210    15.140  Landolt           ISLE             --                              Yamanaka et al. 2015: 
+    55961.50000    15.270    15.130  Landolt            WFC             --                              Yamanaka et al. 2015: 
+    55961.80000    15.280    15.160  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55962.80000    15.030    15.040  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55964.80000    14.890    14.910  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55965.80000    14.740    14.580  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55966.80000    14.630    14.620  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55967.80000    14.610    14.530  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55968.40000    14.440    14.334  Landolt           NICS             --                              Yamanaka et al. 2015: 
+    55968.80000    14.470    14.400  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55969.40000    14.397    14.257  Landolt            NIC             --                              Yamanaka et al. 2015: 
+    55969.70000    14.410    14.310  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55970.70000    14.360    14.270  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55971.80000    14.320    14.290  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55973.80000    14.250    14.120  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55974.40000    14.255    14.062  Landolt            NIC             --                              Yamanaka et al. 2015: 
+    55974.80000    14.280    14.160  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55975.80000    14.170    14.130  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55976.40000    14.094    13.753  Landolt            NIC             --                              Yamanaka et al. 2015: 
+    55977.40000    14.055    13.917  Landolt            NIC             --                              Yamanaka et al. 2015: 
+    55977.40000    14.230    13.940  Landolt            WFC             --                              Yamanaka et al. 2015: 
+    55977.80000    14.070    14.040  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55990.80000    14.080    14.200  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55993.70000    14.170    14.300  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55996.80000    14.290    14.320  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    56006.80000    14.730    14.600  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    56021.70000    15.380    16.580  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    56027.70000    15.250    16.420  Landolt           IRSF             --                              Yamanaka et al. 2015: 
+    55960.40000    15.334    15.081  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.40000    15.079    14.684  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.40000    15.210    15.140  Landolt           ISLE             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.50000    15.270    15.130  Landolt            WFC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.80000    15.280    15.160  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55962.80000    15.030    15.040  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55964.80000    14.890    14.910  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55965.80000    14.740    14.580  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.80000    14.630    14.620  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55967.80000    14.610    14.530  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55968.40000    14.440    14.334  Landolt           NICS             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55968.80000    14.470    14.400  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55969.40000    14.397    14.257  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55969.70000    14.410    14.310  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55970.70000    14.360    14.270  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55971.80000    14.320    14.290  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55973.80000    14.250    14.120  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55974.40000    14.255    14.062  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55974.80000    14.280    14.160  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55975.80000    14.170    14.130  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55976.40000    14.094    13.753  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    14.055    13.917  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    14.230    13.940  Landolt            WFC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.80000    14.070    14.040  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55990.80000    14.080    14.200  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55993.70000    14.170    14.300  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55996.80000    14.290    14.320  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56006.80000    14.730    14.600  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56021.70000    15.380    16.580  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56027.70000    15.250    16.420  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55960.40000    15.334     0.270  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.40000    15.079     0.217  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.40000    15.210     0.030  Landolt           ISLE             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.50000    15.270     0.180  Landolt            WFC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.80000    15.280     0.050  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55962.80000    15.030     0.050  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55964.80000    14.890     0.060  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55965.80000    14.740     0.030  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.40000    14.602     0.064  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.80000    14.630     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55967.80000    14.610     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55968.40000    14.440     0.051  Landolt           NICS             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55968.80000    14.470     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55969.40000    14.397     0.007  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55969.70000    14.410     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55970.70000    14.360     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55971.80000    14.320     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55973.50000    14.262     0.061  Landolt         IR-Cam             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55973.80000    14.250     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55974.40000    14.255     0.006  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55974.80000    14.280     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55975.80000    14.170     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55976.40000    14.094     0.072  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    14.055     0.014  Landolt            NIC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    14.230     0.070  Landolt            WFC             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.80000    14.070     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55990.80000    14.080     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55993.70000    14.170     0.020  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55995.40000    14.536     0.254  Landolt         IR-Cam             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55996.80000    14.290     0.030  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56006.80000    14.730     0.060  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56021.70000    15.380     0.080  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    56027.70000    15.250     0.080  Landolt           IRSF             --           Yamanaka et al. 2015: 2015arXiv150501593Y

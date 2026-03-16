@@ -1,0 +1,21 @@
+Name: sn1981d
+Type: SNIa
+Zhel: 0.00587
+Redshift_error: 0.00003
+Zcmb: 0.00551
+Ra:  50.66490
+Dec: -37.23540
+Distance(m-M): 31.44
+Distance_error(m-M): 0.54
+Distance_source: NED
+Host: 	NGC 1316
+Host_type: SAB0^0(s) pec
+Offset(deg): 0.0280893
+Epoch: 2000
+E(B-V)_MW: 0.0179000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Major_diameter(arcmin):        12.000000
+Minor_diameter(arcmin):        8.5000000
+E(B-V)_MW_ERR: 0.000200000
+Host_ra:       50.673825
+Host_dec:      -37.208227

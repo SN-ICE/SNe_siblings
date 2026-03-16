@@ -1,0 +1,16 @@
+SN: sn2012z
+Filter: uvw1_swift
+Npoints:           12
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55959.27000    15.853     0.075  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55961.45000    15.802     0.070  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55964.52000    15.892     0.082  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55966.50000    16.241     0.091  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55968.16000    16.362     0.087  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55970.61000    17.296     0.104  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55979.10000    18.034     0.137  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55981.86000    18.093     0.171  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55989.29000    19.094     0.219  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55991.63000    19.341     0.262  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55993.51000    19.483     0.290  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093
+    55997.58000    19.532     0.302  Landolt          SWIFT           UVOT          Stritzinger et al 2014: astro-ph/1408.1093

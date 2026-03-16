@@ -1,0 +1,58 @@
+SN: sn2002bo
+Filter: R
+Npoints:           68
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 52341.750    16.298     0.031   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52342.95000    15.900     0.030  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52344.01000    15.370     0.100  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52344.750    14.866     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52345.02000    14.930     0.050  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52345.750    14.543     0.025   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52345.99000    14.550     0.050  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52346.92000    14.320     0.030  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52347.750    14.079     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52350.059    13.817     0.011   Landolt    CTIO0.9m    CT0.9Tek           Krisciunas et al. : 2004AJ....128.3034K
+ 52351.750    13.623     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52352.05000    13.620     0.110  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52352.750    13.536     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52352.96000    13.540     0.050  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52353.750    13.531     0.012   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52354.750    13.544     0.019   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52354.84000    13.500     0.100  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52357.750    13.498     0.012   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52360.148    13.513     0.030   Landolt    CTIO1.5m        None           Krisciunas et al. : 2004AJ....128.3034K
+ 52360.750    13.549     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+  52361.08000    13.450     0.100  Landolt            JKT             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52361.160    13.493     0.030   Landolt    CTIO1.5m        None           Krisciunas et al. : 2004AJ....128.3034K
+ 52362.000    13.550     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52362.750    13.623     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52363.750    13.663     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52364.750    13.732     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52365.750    13.827     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52367.750    13.993     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52369.750    14.088     0.016   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52371.750    14.116     0.013   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52373.102    14.188     0.011   Landolt    CTIO0.9m    CT0.9Tek           Krisciunas et al. : 2004AJ....128.3034K
+ 52375.750    14.149     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52382.750    14.291     0.012   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52388.750    14.717     0.013   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52391.750    14.950     0.017   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52395.750    15.126     0.011   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52398.750    15.212     0.020   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52400.89000    15.130     0.050  Landolt            TNG             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52402.750    15.344     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52406.750    15.529     0.017   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52408.750    15.563     0.012   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52409.95000    15.520     0.030  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+ 52410.750    15.617     0.017   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52416.750    15.799     0.018   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52420.750    15.939     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52424.750    16.081     0.011   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52428.750    16.167     0.029   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52430.750    16.224     0.043   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52435.750    16.416     0.020   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+52435.87000    16.440     0.080  Landolt   Asiago-1.82m             --                  Benetti 2004 et al.: MNRAS,348,261
+52439.98000    16.540     0.040  Landolt            NTT             --                  Benetti 2004 et al.: MNRAS,348,261
+52452.92000    16.860     0.040  Landolt            INT             --                  Benetti 2004 et al.: MNRAS,348,261
+52454.94000    17.100     0.040  Landolt            JKT             --                  Benetti 2004 et al.: MNRAS,348,261
+52457.94000    17.010     0.100  Landolt            JKT             --                  Benetti 2004 et al.: MNRAS,348,261

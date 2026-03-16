@@ -1,0 +1,48 @@
+SN: sn2012z
+Filter: B_swope
+Npoints:           44
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55959.07000    15.591     0.008       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55960.07000    15.368     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55961.07000    15.171     0.008       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55962.06000    15.027     0.006       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55963.08000    14.925     0.007       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55964.10000    14.857     0.006       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55965.11000    14.812     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55966.09000    14.759     0.006       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55967.09000    14.750     0.007       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55968.09000    14.753     0.004       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55969.09000    14.780     0.004       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55970.06000    14.830     0.008       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55971.07000    14.829     0.006       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55972.07000    14.915     0.004       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55973.05000    15.007     0.005       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55974.07000    15.086     0.004       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55979.08000    15.699     0.007       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55985.04000    16.498     0.006       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55986.07000    16.601     0.007       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55988.07000    16.792     0.007       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55991.08000    17.018     0.011       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55992.06000    17.074     0.011       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55993.03000    17.129     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55994.04000    17.168     0.011       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55995.04000    17.237     0.010       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55996.03000    17.250     0.014       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55997.02000    17.299     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55998.02000    17.347     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55999.02000    17.375     0.010       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56000.06000    17.395     0.008       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56001.05000    17.419     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56002.05000    17.422     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56003.05000    17.451     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56004.05000    17.474     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56005.05000    17.478     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56006.04000    17.520     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56007.02000    17.522     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56009.02000    17.545     0.007       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56010.01000    17.551     0.008       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56011.02000    17.596     0.010       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56012.03000    17.581     0.009       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56017.02000    17.625     0.015       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56018.99000    17.644     0.014       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56233.32000    21.411     0.318       Landolt       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093

@@ -1,0 +1,21 @@
+SN: sn2002dj
+Filter: U
+Npoints: 17
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+52439.100 16.070 0.040 Landolt CTIO0.9m   UNKNOWN    Pignata et al. : 2008arXiv0805.1089P
+52440.17646  15.748   0.085  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52443.17282  14.521   0.054  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52444.14465  14.330   0.098  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52452.900 14.300 0.030 Landolt INT        WFC        Pignata et al. : 2008arXiv0805.1089P
+52453.15499  14.244   0.056  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+52455.000 14.410 0.040 Landolt JKT        UNKNOWN    Pignata et al. : 2008arXiv0805.1089P
+52458.100 14.860 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52460.000 15.020 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52463.000 15.420 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52465.000 15.750 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52467.000 16.060 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52473.100 16.750 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52476.000 16.990 0.040 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52481.000 17.440 0.050 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P
+52484.900 17.590 0.150 Landolt NOT2.6m    ALFOSC     Pignata et al. : 2008arXiv0805.1089P
+52518.000 18.430 0.090 Landolt DAN1.54m   DFOSC      Pignata et al. : 2008arXiv0805.1089P

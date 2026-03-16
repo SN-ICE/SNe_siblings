@@ -1,0 +1,21 @@
+Name: sn2002fk
+Type: SNIa
+Zhel:     0.0071250000
+Redshift_error:    1.3000000e-05
+Zcmb:     0.0066180000
+Ra:        50.523792
+Dec:       -15.400889
+Epoch: 2000
+E(B-V)_MW: 0.0344000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 1309
+Host_type: SA(s)bc:
+Distance(m-M):        32.220000
+Distance_error(m-M):       0.34000000
+Distance_method: NED
+Offset(deg):     0.0035140132
+Major_diameter(arcmin):        2.2000000
+Minor_diameter(arcmin):        2.0000000
+E(B-V)_MW_ERR: 0.000400000
+Host_ra:       50.527333
+Host_dec:      -15.400056

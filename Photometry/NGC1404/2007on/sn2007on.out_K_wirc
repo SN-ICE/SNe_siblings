@@ -1,0 +1,11 @@
+SN: sn2007on
+Filter: K_wirc
+Npoints:   7
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    54421.20703  15.916   0.045  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)
+    54426.16016  16.174   0.052  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)
+    54427.17969  16.165   0.051  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)
+    54428.21484  16.059   0.001  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)
+    54456.15234  17.610   0.053  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)
+    54457.12891  17.689   0.050  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)
+    54468.13281  18.331   0.061  Landolt  Swope-1m SITe3-CCD Contreras et al. 2010 (AJ,139,519)/Stritzinger et al. 2011 (AJ,142,156)

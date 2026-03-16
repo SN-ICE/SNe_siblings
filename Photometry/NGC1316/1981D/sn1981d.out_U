@@ -1,0 +1,13 @@
+SN: sn1981d
+Filter: U
+Npoints: 9
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+44674.360 12.610 0.187 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44676.350 12.430 0.158 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44677.360 12.390 0.158 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44683.380 12.880 0.181 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44691.330 13.550 0.247 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44692.330 13.900 0.273 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44698.320 14.030 0.307 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44699.320 14.670 0.359 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44702.330 15.060 0.376 Landolt UNKNOWN    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 

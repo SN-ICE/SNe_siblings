@@ -1,0 +1,21 @@
+Name: sn2006dd
+Type: SNIa
+Zhel:     0.0058710000
+Redshift_error:    3.3000000e-05
+Zcmb:     0.0055130000
+Ra:        50.673417
+Dec:       -37.203611
+Epoch: 2000
+E(B-V)_MW: 0.0179000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 1316
+Host_type: SAB(s)0^0 pec
+Distance(m-M):        31.440000
+Distance_error(m-M):       0.54000000
+Distance_method: NED
+Offset(deg):     0.0046274241
+Major_diameter(arcmin):        12.000000
+Minor_diameter(arcmin):        8.5000000
+E(B-V)_MW_ERR: 0.000200000
+Host_ra:       50.673825
+Host_dec:      -37.208227

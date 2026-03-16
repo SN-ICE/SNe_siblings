@@ -1,0 +1,56 @@
+SN: sn2008fv
+Filter: V
+Npoints:           52
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 54742.860    14.89      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54745.500    14.56      0.06   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54746.920    14.56      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54747.900    14.52      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54748.910    14.47      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54749.910    14.47      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54752.880    14.45      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54754.500    14.52      0.04   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54755.330    14.37      0.03   Landolt   M70   --   Tsvetkov et al. 2010
+ 54755.500    14.55      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54755.940    14.52      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54756.930    14.59      0.05   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54759.660    14.62      0.03   Landolt   S50   --   Tsvetkov et al. 2010
+ 54759.820    14.72      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54760.500    14.86      0.03   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54761.950    14.82      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54762.920    14.91      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54763.970    14.96      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54766.930    15.12      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54767.950    15.17      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54768.920    15.20      0.02   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54769.500    15.25      0.03   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54771.930    15.31      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54773.930    15.36      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54776.860    15.57      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54778.450    15.56      0.03   Landolt   C50   --   Tsvetkov et al. 2010
+ 54778.980    15.65      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54779.500    15.83      0.07   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54779.560    15.65      0.02   Landolt   C60   --   Tsvetkov et al. 2010
+ 54779.980    15.71      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54780.490    15.70      0.02   Landolt   C60   --   Tsvetkov et al. 2010
+ 54780.500    15.93      0.05   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54781.590    15.79      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54781.890    15.85      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54782.410    15.86      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54783.550    15.91      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54784.490    15.94      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54786.420    16.04      0.04   Landolt   C60   --   Tsvetkov et al. 2010
+ 54786.930    16.18      0.04   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54787.970    16.35      0.03   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54788.500    16.33      0.03   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54791.980    16.40      0.04   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54795.360    16.47      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54795.980    16.49      0.04   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54796.480    16.51      0.03   Landolt   C60   --   Tsvetkov et al. 2010
+ 54799.020    16.62      0.05   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54800.500    16.72      0.05   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54801.990    16.66      0.05   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54803.000    16.48      0.12   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54806.960    17.02      0.10   Landolt   TM35   --   Tsvetkov et al. 2010
+ 54807.500    16.92      0.05   Landolt   TNT0.72m   --   Biscardi et al. 2012
+ 54894.360    18.98      0.06   Landolt   M70   --   Tsvetkov et al. 2010

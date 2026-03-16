@@ -1,0 +1,16 @@
+SN: sn2008fv
+Filter: H-AZT
+Npoints:           12
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    54748.60000  15.200   0.080  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54756.60000  15.300   0.050  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54758.60000  15.260   0.080  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54760.60000  15.420   0.050  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54764.60000  15.340   0.090  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54771.60000  15.030   0.040  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54772.60000  15.030   0.020  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54778.60000  15.000   0.080  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54779.60000  14.990   0.060  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54780.60000  15.000   0.100  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54786.60000  15.370   0.050  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57
+    54788.60000  15.480   0.050  Landolt         AZT-24        SWIRCAM                   Biscardi et al. 2012: A&A,537,A57

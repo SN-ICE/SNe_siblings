@@ -1,0 +1,25 @@
+SN: sn2002fk
+Filter: B_4Shooter2
+Npoints: 21
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+52545.412 13.338 0.028 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52552.444 13.375 0.021 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52554.444 13.550 0.017 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52557.347 13.735 0.035 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52559.383 13.940 0.016 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52562.328 14.274 0.020 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52573.320 15.419 0.019 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52576.338 15.655 0.015 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52582.438 15.999 0.016 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52583.322 16.069 0.029 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52601.211 16.565 0.018 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52602.249 16.563 0.020 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52603.255 16.588 0.018 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52612.310 16.763 0.035 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52614.232 16.778 0.017 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52620.280 16.854 0.018 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52635.183 17.126 0.022 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52637.143 17.145 0.019 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52644.064 17.216 0.033 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52644.075 17.226 0.022 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H
+52661.171 17.535 0.035 Landolt FLWO1.2m   4Shooter2  Hicken et al. : 2009arXiv0901.4787H

@@ -1,0 +1,22 @@
+SN: sn2002cv
+Filter: R
+Npoints:           18
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 52408.750    19.810      0.18   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52409.740    19.620      0.27   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52409.750    19.790      0.26   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52410.740    19.540      0.06   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52411.410    19.420      0.68   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52411.750    19.350      0.09   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52417.750    19.300      0.25   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52421.750    19.340      0.18   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52425.750    19.650      0.07   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52429.750    20.120      0.16   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52431.750    19.720      0.12   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52433.700    20.270      0.12   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52436.710    19.650      0.16   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52436.750    19.620      0.20   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52440.390    19.180      0.08   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52452.400    20.090      0.08   Landolt Newton-2.5m   --    Elias-Rosa et al. 2008
+ 52453.420    20.080      0.11   Landolt Newton-2.5m   --    Elias-Rosa et al. 2008
+ 52458.450    20.070      0.23   Landolt JKT1m   --    Elias-Rosa et al. 2008

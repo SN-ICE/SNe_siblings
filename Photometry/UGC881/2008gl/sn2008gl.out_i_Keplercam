@@ -1,0 +1,18 @@
+SN: sn2008gl
+Filter: i_Keplercam
+Npoints:  14
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    54762.19531  17.494   0.025     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54763.35547  17.430   0.028     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54766.31641  17.383   0.026     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54767.26953  17.431   0.028     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54768.24219  17.444   0.027     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54775.36719  17.825   0.054     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54786.26172  18.052   0.043     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54790.25391  17.962   0.038     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54794.21484  18.032   0.041     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54800.26953  18.527   0.062     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54802.20312  18.679   0.053     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54811.20703  19.220   0.315     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54825.12500  19.817   0.117     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54831.09375  19.845   0.173     AB  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H

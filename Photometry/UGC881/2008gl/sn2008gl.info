@@ -1,0 +1,18 @@
+Name: sn2008gl
+Type: SNIa
+Zhel:      0.034017000
+Redshift_error:    0.00011700000
+Zcmb:      0.032969000
+Ra:        20.228417
+Dec:        4.8053060
+Epoch: 2000
+E(B-V)_MW: 0.0244000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: UGC 00881
+Host_type: E
+Offset(deg):     0.0068678259
+Major_diameter(arcmin):        1.3000000
+Minor_diameter(arcmin):        1.1000000
+E(B-V)_MW_ERR: 0.000800000
+Host_ra:       20.222791
+Host_dec:       4.8013390

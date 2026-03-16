@@ -1,0 +1,27 @@
+SN: sn2007on
+Filter: V_swope
+Npoints:  23
+MJD       Mag    DMag  magsys  Telescope  Detector   Source   
+54411.289   14.173    0.006   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54413.320   13.650    0.016   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54417.219   13.128    0.006   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54418.250   13.058    0.008   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54422.230   12.957    0.006   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54423.230   13.020    0.008   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54426.160   13.118    0.006   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54428.219   13.164    0.009   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54435.160   13.956    0.008   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54443.230   14.690    0.005   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54445.230   14.813    0.006   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54449.199   14.986    0.009   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54453.141   15.154    0.008   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54455.121   15.230    0.007   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54458.191   15.335    0.009   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54462.230   15.465    0.007   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54468.141   15.651    0.011   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54484.090   16.103    0.010   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54488.078   16.231    0.010   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54494.121   16.396    0.009   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54497.121   16.500    0.009   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54499.102   16.557    0.019   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3
+54508.109   16.817    0.011   Landolt   Swope-1m   SITe3-CCD_after_Jan25_2006   CSPI-DR3

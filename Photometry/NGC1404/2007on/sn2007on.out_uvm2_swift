@@ -1,0 +1,27 @@
+SN: snsn2007on
+Filter: uvm2_swift
+Npoints:  23
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+  54410.79   16.759000    0.096000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54412.13   16.167000    0.093000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54414.38   15.709000    0.091000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54416.55   15.696000    0.089000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54418.96   15.983000    0.091000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54420.50   16.079000    0.088000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54422.48   16.457000    0.084000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54423.96   16.580000    0.114000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54424.72   16.732000    0.083000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54426.36   16.983000    0.083000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54428.73   17.153000    0.083000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54430.40   17.265000    0.084000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54432.56   17.522000    0.085000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54435.49   17.603000    0.084000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54436.84   17.676000    0.085000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54438.77   17.729000    0.089000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54442.86   17.767000    0.085000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54446.17   17.927000    0.093000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54450.13   17.949000    0.090000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54454.17   18.061000    0.097000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54458.82   18.215000    0.098000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54461.31   18.332000    0.094000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627
+  54468.76   18.821000    0.108000  Landolt   SWIFT    UVOT Milne, P. A., et al. 2010, ApJ, 721, 1627

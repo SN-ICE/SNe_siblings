@@ -1,0 +1,5 @@
+SN: sn2012z
+Filter: U
+Npoints:            1
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55965.40000    14.072     0.106  Landolt            MSI             --           Yamanaka et al. 2015: 2015arXiv150501593Y

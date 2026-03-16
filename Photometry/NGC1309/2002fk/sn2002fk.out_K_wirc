@@ -1,0 +1,27 @@
+SN: sn2002fk
+Filter: K_wirc
+Npoints:           23
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52535.70000    15.107     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52536.70000    14.797     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52537.80000    14.532     0.015  Landolt         duPont             --               Cartier et al.: private communication
+    52538.70000    14.323     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52539.70000    14.103     0.015  Landolt         duPont             --               Cartier et al.: private communication
+    52540.70000    13.997     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52541.70000    13.863     0.017  Landolt          Baade             --               Cartier et al.: private communication
+    52541.70000    13.926     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52542.70000    13.766     0.019  Landolt          Baade             --               Cartier et al.: private communication
+    52544.70000    13.741     0.017  Landolt          Baade             --               Cartier et al.: private communication
+    52546.60000    13.859     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52560.70000    14.264     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52562.70000    14.262     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52567.80000    14.152     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52571.80000    14.083     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52590.80000    14.922     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52593.80000    15.063     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52597.50000    15.249     0.011  Landolt         duPont             --               Cartier et al.: private communication
+    52600.60000    15.350     0.030  Landolt         duPont             --               Cartier et al.: private communication
+    52617.50000    16.010     0.027  Landolt         duPont             --               Cartier et al.: private communication
+    52619.70000    16.070     0.027  Landolt         duPont             --               Cartier et al.: private communication
+    52631.60000    16.549     0.033  Landolt         duPont             --               Cartier et al.: private communication
+    52650.60000    17.039     0.056  Landolt         duPont             --               Cartier et al.: private communication

@@ -1,0 +1,42 @@
+SN: sn2012z
+Filter: r_swope
+Npoints:           38
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55959.07000    15.582     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55960.07000    15.322     0.009       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55961.07000    15.124     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55963.08000    14.814     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55964.10000    14.704     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55965.11000    14.608     0.008       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55967.09000    14.472     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55968.09000    14.417     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55969.09000    14.369     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55970.06000    14.336     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55971.07000    14.288     0.009       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55972.07000    14.287     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55973.05000    14.279     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55974.07000    14.268     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55979.08000    14.322     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55985.04000    14.604     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55988.07000    14.800     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55990.08000    14.925     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55991.08000    14.983     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55992.06000    15.047     0.008       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55993.03000    15.100     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55994.04000    15.157     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55995.04000    15.215     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55996.03000    15.267     0.008       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55997.02000    15.310     0.007       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55998.02000    15.349     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    55999.02000    15.396     0.009       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56000.06000    15.418     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56001.05000    15.467     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56002.05000    15.502     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56003.05000    15.530     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56004.05000    15.563     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56006.04000    15.623     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56007.02000    15.676     0.009       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56009.02000    15.702     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56010.01000    15.741     0.006       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56014.01000    15.850     0.005       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093
+    56017.99000    15.942     0.004       AB       Swope-1m      SiTe3-CCD          Stritzinger et al 2014: astro-ph/1408.1093

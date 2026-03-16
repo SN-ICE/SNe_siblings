@@ -1,0 +1,25 @@
+SN: sn2002bo
+Filter: R_4Shooter2
+Npoints:           21
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52344.25468  15.300   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52345.31841  14.905   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52345.32679  14.894   0.016  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52345.33757  14.881   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52346.22049  14.675   0.029  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52348.12424  14.131   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52350.17147  13.818   0.019  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52353.20697  13.577   0.016  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52355.18200  13.506   0.026  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52369.24671  14.024   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52371.26363  14.119   0.026  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52373.26657  14.133   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52374.22236  14.133   0.012  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52377.16324  14.162   0.019  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52378.14194  14.179   0.016  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52381.18293  14.244   0.016  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52382.23806  14.262   0.015  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52397.13595  15.146   0.014  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52402.24853  15.303   0.026  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52412.18348  15.669   0.014  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52435.19338  16.688   0.034  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H

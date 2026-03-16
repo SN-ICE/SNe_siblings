@@ -1,0 +1,8 @@
+SN: sn2012z
+Filter: V_Keplercam
+Npoints:           4
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+55969.10 14.48 0.01 Landolt  FLWO1.2m Keplercam  Foley et al. 2012:astro-ph/1212.2209
+55977.12 14.52 0.01 Landolt  FLWO1.2m Keplercam  Foley et al. 2012:astro-ph/1212.2209
+55978.14 14.60 0.01 Landolt  FLWO1.2m Keplercam  Foley et al. 2012:astro-ph/1212.2209
+55992.12 15.61 0.01 Landolt  FLWO1.2m Keplercam  Foley et al. 2012:astro-ph/1212.2209

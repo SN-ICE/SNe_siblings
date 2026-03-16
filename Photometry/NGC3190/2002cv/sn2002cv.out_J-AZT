@@ -1,0 +1,21 @@
+SN: sn2002cv
+Filter: J-AZT
+Npoints:           17
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52403.89000  17.050   0.110  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52407.85000  15.460   0.010  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52408.85000  15.260   0.010  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52409.82000  15.070   0.020  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52410.86000  14.900   0.010  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52411.88000  14.890   0.010  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52414.83000  14.750   0.030  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52422.91000  15.370   0.040  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52424.92000  15.690   0.070  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52425.91000  15.800   0.020  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52426.83000  15.850   0.040  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52430.86000  16.870   0.080  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52437.85000  16.330   0.030  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52441.03000  16.040   0.010  Landolt        ESO-NTT           SofI          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52445.86000  15.770   0.050  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52464.83000  15.870   0.090  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52467.83000  16.500   0.100  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503

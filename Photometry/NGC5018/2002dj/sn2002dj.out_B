@@ -1,0 +1,36 @@
+SN: sn2002dj
+Filter: B
+Npoints:           32
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 52438.750    15.910     0.018   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52439.102    16.060     0.020   Landolt    CTIO0.9m     UNKNOWN              Pignata et al. : 2008arXiv0805.1089P
+ 52439.898    15.640     0.020   Landolt         NTT        EMMI              Pignata et al. : 2008arXiv0805.1089P
+ 52440.750    15.208     0.015   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52442.750    14.778     0.017   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52445.750    14.452     0.023   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52448.750    14.329     0.019   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52450.750    14.313     0.014   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52452.750    14.380     0.012   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52452.898    14.360     0.020   Landolt         INT         WFC              Pignata et al. : 2008arXiv0805.1089P
+ 52453.898    14.410     0.020   Landolt         JKT     UNKNOWN              Pignata et al. : 2008arXiv0805.1089P
+ 52454.750    14.459     0.011   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52455.000    14.460     0.020   Landolt         JKT     UNKNOWN              Pignata et al. : 2008arXiv0805.1089P
+ 52456.750    14.589     0.019   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52458.000    14.660     0.090   Landolt         JKT     UNKNOWN              Pignata et al. : 2008arXiv0805.1089P
+ 52458.102    14.670     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52458.750    14.748     0.011   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52460.000    14.810     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52460.750    14.932     0.010   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52462.750    15.146     0.024   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52463.000    15.130     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52465.000    15.390     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52465.750    15.516     0.021   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52467.000    15.610     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52467.750    15.722     0.023   Landolt       KAIT3          --     Ganeshalingam et al 2010, 2010yCat..21900418G
+ 52473.102    16.290     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52476.000    16.540     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52479.898    16.890     0.020   Landolt     NOT2.6m      ALFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52481.000    16.910     0.020   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52495.000    17.410     0.040   Landolt    CTIO0.9m     UNKNOWN              Pignata et al. : 2008arXiv0805.1089P
+ 52524.000    17.750     0.190   Landolt    DAN1.54m       DFOSC              Pignata et al. : 2008arXiv0805.1089P
+ 52724.301    21.000     0.040   Landolt      VLTUT2   FORS1_UT2              Pignata et al. : 2008arXiv0805.1089P

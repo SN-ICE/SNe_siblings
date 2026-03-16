@@ -1,0 +1,17 @@
+SN: sn2005kc
+Filter: V_oswope
+Npoints:  13
+MJD       Mag    DMag  magsys  Telescope  Detector   Source   
+53687.020   17.010    0.013   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53689.070   16.502    0.011   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53690.039   16.347    0.008   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53694.078   15.899    0.007   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53695.090   15.852    0.009   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53698.051   15.769    0.006   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53699.039   15.758    0.008   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53702.051   15.803    0.007   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53706.059   15.930    0.007   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53712.031   16.343    0.010   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53716.039   16.630    0.010   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53720.039   16.848    0.011   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3
+53728.039   17.345    0.014   Landolt   Swope-1m   SITe3-CCD_prior_Jan14_2006   CSPI-DR3

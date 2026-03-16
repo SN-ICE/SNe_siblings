@@ -1,0 +1,24 @@
+SN: sn2002bo
+Filter: J-pers
+Npoints:           20
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52345.19000  14.623   0.030  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52346.18000  14.478   0.057  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52350.16000  13.854   0.084  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52351.5      13.83    0.08   Landolt         TCS                --             Benetti et al. 2008: MNRAS,348,261
+    52353.6      13.70    0.09   Landolt         TCS                --             Benetti et al. 2008: MNRAS,348,261
+    52354.15000  13.680   0.023  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52355.5      13.88    0.08   Landolt         TCS                --             Benetti et al. 2008: MNRAS,348,261
+    52357.5      14.01    0.09   Landolt         TCS                --             Benetti et al. 2008: MNRAS,348,261
+    52358.14000  13.911   0.030  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52362.12000  14.257   0.029  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52366.12000  14.975   0.099  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52370.05000  15.386   0.054  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52370.4      15.50    0.07   Landolt         NOT                --             Benetti et al. 2008: MNRAS,348,261
+    52376.08000  15.105   0.075  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52381.08000  14.752   0.047  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52385.07000  14.683   0.043  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52389.07000  14.819   0.025  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52390.03000  14.892   0.038  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52396.98000  15.607   0.075  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K
+    52400.04000  15.710   0.037  Landolt         YALO1m             --             Krisciunas et al. : 2001AJ....122.1616K

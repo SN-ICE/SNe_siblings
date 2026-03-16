@@ -1,0 +1,14 @@
+SN: sn2008gl
+Filter: Ks-2mass
+Npoints:  10
+MJD       Counts    Dcounts  zp dzp magsys  Telescope  Detector  Source
+    54762.28906    2007.007     518.515 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54763.17969    2628.889     420.095 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54768.14062    1535.540     245.379 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54779.19141     911.973     173.119 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54784.17188    1230.004     348.410 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54785.17969    1298.102     370.522 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54786.16016    1383.048     167.042 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54792.19922    1189.291     190.048 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54793.14062    1385.399     221.386 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54794.21094    1541.044     395.305 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F

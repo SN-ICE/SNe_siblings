@@ -1,0 +1,18 @@
+SN: sn2011at
+Filter: H-2mass
+Npoints:           14
+MJD       Counts    Dcounts  zp dzp magsys  Telescope  Detector  Source
+    55645.19922   13238.681     390.716 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55647.19141   14923.487     542.724 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55649.21875   16377.396     736.146 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55650.19141   17081.412    2729.602 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55651.19922   17536.549     450.080 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55655.17188   18138.811     674.930 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55656.17188   18323.688    2928.116 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55657.16016   20630.986    3296.822 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55659.17969   17987.006     715.230 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55662.17969   17298.137    2764.234 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55667.14062   10731.849     556.104 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55670.12891   10066.958    1608.695 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55677.12891    7988.421     322.209 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55696.17188    3706.856     552.920 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F

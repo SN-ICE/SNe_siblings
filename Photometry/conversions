@@ -1,0 +1,112 @@
+SN2008fv
+	B4sh
+	Bs
+	H-AZT
+	H2m
+	Is
+	J-AZT
+	J2m
+	K-AZT
+	Ks2m
+	R4sh
+	Rs
+	Us
+	V4sh
+	Vs
+SN1997bb
+	Bs
+	Is
+	Rs
+	Us
+	Vs
+
+SN2021hpr
+	ztfg---->ztf_g
+	ztfi---->ztf_i
+	ztfr---->ztf_r
+
+SN2002bo
+	B4sh
+	B_INT--->Bs
+	B_JKT--->Bs
+	B_S70--->Bs
+	B_TNG--->Bs
+	B_asiago1.82m---->Bs
+	B_not---->Bnot
+	B_ntt---->Bs
+	Bctio_0.9m---->Bctio
+	Bctio_1.5m---->BANDI
+	Bkait----->Bkait
+
+	H2m
+	HANDI
+	H_not---->Hnot
+	I4sh
+	I_Asiago_1.82m
+	I_INT
+	I_JKKT
+	I_S70
+	I_TNG
+	I_ntt
+	Ictio0.9
+	Ictio1.5m
+	Ikait
+	J2m
+	JANDI
+	J_not
+	KANDI
+	Ks2m
+	R4sh
+	R_Asiago_1.82m
+	R_INT
+	R_JKT
+	R_TNG
+	R_ntt
+	Rctio_0.9m
+	Rctio_1.5m
+	Rkait
+	U4sh
+	Uctio0.9m
+	Uctio1.5m
+	Us
+	V4sh
+	V_INT
+	V_JKT
+	V_S70
+	V_TNG
+	V_asiago1.82m
+	V_ntt
+	Vctio0.9m
+	Vctio1.5m
+	Vkait
+
+	SN2002cv
+	H2m
+	I_JKT-1m--->Is
+	I_NTT-EMMI--->Is
+	I_Newton-2.5m--->Is
+	I_ekar_1.82--->Is
+	I_nickel-1m--->Is
+	I_tnt--->Is
+	Ikait
+	J2m
+	J_ntt
+	Ks2m
+	Ks_ntt--->K_ntt
+	R_JKT-1m
+	R_Newton-2.5m
+	R_Nikel1m
+	R_tnt_0.72
+	Rkait
+
+	atlas_c--->ATgr
+	atlas_o--->ATri
+	g,r,i,u,z_swope--->g,r,i
+
+	band_retrocam---->band+d
+	band_keplercam--->band+k
+	band_oretrocam------->band+j
+
+	 V_CTIO0.4m--->Vp135
+
+

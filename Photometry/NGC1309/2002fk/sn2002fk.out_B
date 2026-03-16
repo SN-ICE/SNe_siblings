@@ -1,0 +1,43 @@
+SN: sn2002fk
+Filter: B
+Npoints:           39
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 52535.000    15.058     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52536.000    14.664     0.011   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52537.000    14.344     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52541.000    13.597     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52543.000    13.469     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52544.000    13.383     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52548.000    13.325     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52549.000    13.312     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52550.000    13.348     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52551.000    13.382     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52551.000    13.462     0.011   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC
+ 52552.000    13.464     0.010   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC
+ 52553.000    13.517     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52555.000    13.657     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52559.000    13.972     0.011   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52561.000    14.224     0.013   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52562.000    14.297     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52565.000    14.669     0.010   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52573.750    15.552     0.013   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52576.000    15.732     0.016   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52579.000    15.928     0.013   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52581.750    16.084     0.014   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52582.000    16.181     0.010   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC
+ 52583.000    16.245     0.010   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC
+ 52588.000    16.323     0.020   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52593.750    16.515     0.019   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52603.750    16.654     0.018   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52606.750    16.753     0.027   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52609.750    16.814     0.035   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52612.750    16.800     0.018   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52612.750    16.861     0.038   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC
+ 52615.750    16.874     0.039   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52618.750    16.889     0.022   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52619.750    16.956     0.013   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC
+ 52630.750    17.154     0.029   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52643.750    17.324     0.049   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52662.750    17.670     0.097   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52672.750    17.723     0.102   Landolt       KAIT3    --Ganeshalingam et al 2010, 2010yC
+ 52673.500    17.677     0.039   Landolt      NICKEL    --Ganeshalingam et al 2010, 2010yC

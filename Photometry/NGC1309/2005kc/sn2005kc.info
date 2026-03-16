@@ -1,0 +1,18 @@
+Name: sn2005kc
+Type: SNIa
+Zhel:      0.015120000
+Redshift_error:    1.7000000e-05
+Zcmb:      0.013900000
+Ra:        338.53058
+Dec:        5.5684170
+Epoch: 2000
+E(B-V)_MW: 0.113600
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 7311
+Host_type: Sab
+Offset(deg):     0.0030038089
+Major_diameter(arcmin):        1.6000000
+Minor_diameter(arcmin):       0.80000000
+E(B-V)_MW_ERR: 0.00230000
+Host_ra:       338.52796
+Host_dec:       5.5698940

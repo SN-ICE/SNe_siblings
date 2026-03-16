@@ -1,0 +1,21 @@
+Name: sn2008fv
+Type: SNIa
+Zhel:     0.0093460000
+Redshift_error:    3.0000000e-06
+Zcmb:     0.0095430000
+Ra:        154.23867
+Dec:        73.410111
+Epoch: 2000
+E(B-V)_MW: 0.0213000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 3147
+Host_type: SA(rs)bc
+Distance(m-M):        33.080000
+Distance_error(m-M):       0.33000000
+Distance_method: NED
+Offset(deg):      0.010310462
+Major_diameter(arcmin):        3.9000000
+Minor_diameter(arcmin):        3.5000000
+E(B-V)_MW_ERR: 0.00150000
+Host_ra:       154.22355
+Host_dec:       73.400749

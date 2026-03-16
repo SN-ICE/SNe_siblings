@@ -1,0 +1,31 @@
+SN: sn2002cv
+Filter: I
+Npoints:           27
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+ 52409.370    17.230      0.14   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52409.740    17.450      0.11   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52409.750    17.480      0.03   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52410.390    17.180      0.44   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52410.400    17.280      0.04   Landolt EKAR-1.82m   --    Elias-Rosa et al. 2008
+ 52410.740    16.890      0.11   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52411.410    16.690      0.18   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52412.380    16.650      0.44   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52415.390    16.670      0.09   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52417.750    16.840      0.12   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52421.750    17.040      0.14   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52423.370    17.250      0.12   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52424.330    17.230      0.10   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52425.360    17.240      0.10   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52425.750    17.330      0.30   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52427.280    17.190      0.07   Landolt TNT-0.72m   --    Elias-Rosa et al. 2008
+ 52429.750    17.310      0.56   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52431.750    17.240      0.46   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52433.700    17.150      0.14   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52436.370    17.200      0.02   Landolt EKAR-1.82m   --    Elias-Rosa et al. 2008
+ 52436.710    17.080      0.10   Landolt Nickel-1m   --    Elias-Rosa et al. 2008
+ 52436.750    17.250      0.24   Landolt KAIT-0.76m   --    Elias-Rosa et al. 2008
+ 52440.390    17.220      0.02   Landolt ESO-NTT3.6m   EMMI    Elias-Rosa et al. 2008
+ 52452.400    18.160      0.05   Landolt Newton-2.5m   --    Elias-Rosa et al. 2008
+ 52453.420    18.330      0.06   Landolt Newton-2.5m   --    Elias-Rosa et al. 2008
+ 52455.430    17.850      0.30   Landolt JKT-1m   --    Elias-Rosa et al. 2008
+ 52458.450    17.820      0.07   Landolt JKT-1m   --    Elias-Rosa et al. 2008

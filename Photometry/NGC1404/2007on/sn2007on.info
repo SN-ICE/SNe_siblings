@@ -1,0 +1,21 @@
+Name: sn2007on
+Type: SNIa
+Zhel: 0.006494
+Redshift_error: 0.000013
+Zcmb: 0.006187
+Ra: 54.7124958
+Dec: -35.5753111
+Host: NGC 1404
+Host_type: E1
+Distance(m-M): 31.35
+Distance_error(m-M): 0.29
+Distance_source: NED
+Offset(deg): 0.0193347
+Epoch: 2000
+E(B-V)_MW: 0.00980000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Major_Diameter(arcmin):   3.3
+Minor_Diameter(arcmin):   3.0
+E(B-V)_MW_ERR: 0.000300000
+Host_ra:       54.716333
+Host_dec:      -35.594389

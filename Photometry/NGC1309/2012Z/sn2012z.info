@@ -1,0 +1,58 @@
+Name: sn2012z
+Type: Ia
+Zhel:     0.0071250000
+Redshift_error:    1.3000000e-05
+Zcmb:     0.0066180000
+Ra:        50.522292
+Dec:       -15.387667
+Epoch: 2000
+E(B-V)_MW:      0.036000000
+E(B-V)_MW_Ref: Schlafly & Finkbeiner 2011, Appendix; 2011ApJ...737..103S
+Host: NGC 1309
+Host_type: SA(s)bc:
+Distance(m-M):        32.220000
+Distance_error(m-M):       0.38000000
+Distance_method: NED
+Offset(deg):      0.013308207
+Major_diameter(arcmin):        2.2000000
+Minor_diameter(arcmin):        2.0000000
+Nspectra:       37
+Specobs: 55958.000                       --                     Lick                                                3m                                       -
+Specobs: 55958.199                       --                     Kast                                             Stahl                                      et
+Specobs: 55959.199                       --                     Kast                                             Stahl                                      et
+Specobs: 55960.000SN2012Z_PSNJ0322_120203_K                      KAO                                                 -                                    LOSA
+Specobs: 55961.000PSNinNGC1309_howsp_120204                   Kanata                                                 -                                  HOWPol
+Specobs: 55965.000SN2012Z_PSNJ0322_120208_K                      KAO                                                 -                                    LOSA
+Specobs: 55966.000PSNinNGC1309_howsp_120209                   Kanata                                                 -                                  HOWPol
+Specobs: 55968.000PSNinNGC1309_howsp_120211                   Kanata                                                 -                                  HOWPol
+Specobs: 55968.000SN2012Z_PSNJ0322_120211_K                      KAO                                                 -                                    LOSA
+Specobs: 55969.000PSNinNGC1309_howsp_120212                   Kanata                                                 -                                  HOWPol
+Specobs: 55969.000                       --                      NOT                                                 -                                  ALFOSC
+Specobs: 55973.000                       --                     FLWO                                              1.5m                                       -
+Specobs: 55975.000PSNinNGC1309_howsp_120218                   Kanata                                                 -                                  HOWPol
+Specobs: 55975.000                       --                      NOT                                                 -                                  ALFOSC
+Specobs: 55976.000PSNinNGC1309_howsp_120219                   Kanata                                                 -                                  HOWPol
+Specobs: 55976.000                       --                     FLWO                                              1.5m                                       -
+Specobs: 55976.000SN2012Z_PSNJ0322_120219_K                      KAO                                                 -                                    LOSA
+Specobs: 55977.000PSNinNGC1309_howsp_120220                   Kanata                                                 -                                  HOWPol
+Specobs: 55978.000                       --                     FLWO                                              1.5m                                       -
+Specobs: 55978.000                       --                     FLWO                                              1.5m                                       -
+Specobs: 55978.301                       --                     LRIS                                             Stahl                                      et
+Specobs: 55979.000                       --            Magellan-Clay                                                 -                                  LDSS-3
+Specobs: 55982.000                       --                      NOT                                                 -                                  ALFOSC
+Specobs: 55983.000PSNinNGC1309_howsp_120226                   Kanata                                                 -                                  HOWPol
+Specobs: 55984.000PSNinNGC1309_howsp_120227                   Kanata                                                 -                                  HOWPol
+Specobs: 55988.000                       --            Magellan-Clay                                                 -                                  LDSS-3
+Specobs: 55997.000PSNinNGC1309_howsp_120311                   Kanata                                                 -                                  HOWPol
+Specobs: 55999.000PSNinNGC1309_howsp_120313                   Kanata                                                 -                                  HOWPol
+Specobs: 56001.000PSNinNGC1309_howsp_120315                   Kanata                                                 -                                  HOWPol
+Specobs: 56001.000                       --                    Keck1                                                 -                                    LRIS
+Specobs: 56001.199                       --                     LRIS                                             Stahl                                      et
+Specobs: 56019.000                       --                     Lick                                                3m                                       -
+Specobs: 56161.000                       --                     SALT                                                 -                                     RSS
+Specobs: 56182.000                       --               LCO-duPont                                                 -                                   WFCCD
+Specobs: 56215.000                       --                    Keck2                                                 -                                  DEIMOS
+Specobs: 56222.000                       --                   Subaru                                                 -                                   FOCAS
+Specobs: 56222.000                       --                   Subaru                                                 -                                   FOCAS
+Host_ra:       50.527333
+Host_dec:      -15.400056

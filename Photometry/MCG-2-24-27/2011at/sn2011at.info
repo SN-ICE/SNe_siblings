@@ -1,0 +1,17 @@
+Name: sn2011at
+Type: Ia
+Zhel:     0.0067580000
+Redshift_error:    2.0000000e-05
+Zcmb:     0.0078660000
+Ra:        142.23983
+Dec:       -14.805722
+Epoch: 2000
+E(B-V)_MW:      0.062000000
+E(B-V)_MW_Ref: Schlafly & Finkbeiner 2011, Appendix; 2011ApJ...737..103S
+Host: MCG -02-24-027
+Host_type: SB(s)d
+Offset(deg):     0.0058706423
+Major_diameter(arcmin):        1.4000000
+Minor_diameter(arcmin):        1.1000000
+Host_ra:       142.24560
+Host_dec:      -14.807560

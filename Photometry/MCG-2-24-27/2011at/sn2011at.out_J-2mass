@@ -1,0 +1,17 @@
+SN: sn2011at
+Filter: J-2mass
+Npoints:           13
+MJD       Counts    Dcounts  zp dzp magsys  Telescope  Detector  Source
+    55645.19922    4190.154      24.385 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55647.19141    4382.505      91.252 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55649.21875    4420.408     706.379 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55650.19141    4485.042      33.983 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55651.19922    5374.972    1216.215 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55655.17188    5892.408      57.370 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55656.17188    6401.435      26.579 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55657.16016    8276.353    1872.721 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55659.17969    8400.356      16.754 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55662.17969    9614.087     141.636 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55667.14062    6420.835      98.755 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55677.12891    3263.469      76.903 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F
+    55696.17188     851.697      92.047 25.00  None   Landolt        FLWO    PAIRITEL         Friedman et al. 2015: 2015ApJS..220....9F

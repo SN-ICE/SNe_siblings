@@ -1,0 +1,19 @@
+SN: snsn2006dd
+Filter: uvw1_swift
+Npoints:  15
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+  53906.90   15.348000    0.061000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53928.13   14.501000    0.045000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53930.50   14.850000    0.048000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53932.44   15.187000    0.064000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53934.42   15.516000    0.081000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53936.87   15.879000    0.099000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53939.18   16.116000    0.106000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53942.87   16.563000    0.114000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53945.18   16.699000    0.119000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53954.30   17.347000    0.155000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53959.52   17.369000    0.157000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53966.83   17.687000    0.179000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53971.51   17.879000    0.199000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53979.33   18.166000    0.236000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53997.62   18.670000    0.332000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517

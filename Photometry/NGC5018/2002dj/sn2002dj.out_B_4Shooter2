@@ -1,0 +1,16 @@
+SN: sn2002dj
+Filter: B_4Shooter2
+Npoints:           12
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52440.17969  15.589   0.028  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52442.17687  15.045   0.029  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52443.17606  14.844   0.026  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52444.14787  14.711   0.027  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52447.16639  14.437   0.032  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52449.16720  14.365   0.032  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52451.15494  14.344   0.030  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52452.14632  14.368   0.028  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52452.15367  14.372   0.031  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52453.14759  14.394   0.028  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52453.15814  14.382   0.026  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H
+    52461.15758  14.906   0.025  Landolt  FLWO1.2m 4Shooter2       Hicken et al. : 2009arXiv0901.4787H

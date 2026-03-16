@@ -1,0 +1,33 @@
+SN: sn2012z
+Filter: g_2.5m
+Npoints:           29
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55960.40000    15.330     0.020  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.40000    15.160     0.030  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55961.50000    15.125     0.004  AB      MITSuME-I             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55964.40000    14.950     0.060  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55965.40000    14.738     0.047  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55965.40000    14.770     0.050  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.40000    14.714     0.047  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.50000    14.720     0.030  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55966.50000    14.790     0.030  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55968.40000    14.670     0.010  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55969.60000    14.669     0.005  AB      MITSuME-I             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55971.50000    14.667     0.003  AB      MITSuME-I             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55972.50000    14.820     0.050  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55973.40000    14.800     0.020  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55974.40000    14.784     0.063  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55975.40000    14.870     0.020  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55975.40000    14.893     0.059  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55976.40000    14.906     0.057  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55976.40000    15.000     0.020  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    15.090     0.060  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55977.40000    15.100     0.020  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55980.40000    15.420     0.060  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55983.40000    15.670     0.050  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55984.40000    15.840     0.060  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55987.40000    16.170     0.170  AB      MITSuME-A             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55987.50000    16.165     0.007  AB      MITSuME-I             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55988.50000    16.195     0.034  AB      MITSuME-I             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55994.50000    16.611     0.024  AB      MITSuME-I             --           Yamanaka et al. 2015: 2015arXiv150501593Y
+    55999.50000    17.000     0.190  AB      MITSuME-O             --           Yamanaka et al. 2015: 2015arXiv150501593Y

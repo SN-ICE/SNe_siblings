@@ -1,0 +1,10 @@
+SN: sn2012z
+Filter: Y_wirc
+Npoints:            6
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    55992.01541    13.899     0.013  Landolt         duPont             --          Stritzinger et al 2014: astro-ph/1408.1093
+    55996.99164    14.047    12.000  Landolt         duPont             --          Stritzinger et al 2014: astro-ph/1408.1093
+    55999.99606    14.139    12.000  Landolt         duPont             --          Stritzinger et al 2014: astro-ph/1408.1093
+    56000.99526    14.185     0.013  Landolt         duPont             --          Stritzinger et al 2014: astro-ph/1408.1093
+    56021.96819    14.912     0.011  Landolt         duPont             --          Stritzinger et al 2014: astro-ph/1408.1093
+    56167.35063    19.818     0.055  Landolt         duPont             --          Stritzinger et al 2014: astro-ph/1408.1093

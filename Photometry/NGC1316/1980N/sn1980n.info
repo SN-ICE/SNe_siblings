@@ -1,0 +1,21 @@
+Name: sn1980n
+Type: SNIa
+Zhel: 0.00587
+Redshift_error: 0.00003
+Zcmb: 0.00551
+Ra:  50.74820
+Dec: -37.21340
+Distance(m-M): 31.44
+Distance_error(m-M): 0.54
+Distance_source: NED
+Offset(deg): 0.0594593
+Host: NGC 1316
+Host_type: SAB0^0(s) pec
+Epoch: 2000
+E(B-V)_MW: 0.0180000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Major_diameter(arcmin):        12.000000
+Minor_diameter(arcmin):        8.5000000
+E(B-V)_MW_ERR: 0.000100000
+Host_ra:       50.673825
+Host_dec:      -37.208227

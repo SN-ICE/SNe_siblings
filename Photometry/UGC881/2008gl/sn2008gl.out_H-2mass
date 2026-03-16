@@ -1,0 +1,16 @@
+SN: sn2008gl
+Filter: H-2mass
+Npoints:  12
+MJD       Counts    Dcounts  zp dzp magsys  Telescope  Detector  Source
+    54762.28906    1002.707     163.594 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54768.14062    1474.982     235.701 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54772.25000     924.018     202.918 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54777.23047     748.188     239.067 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54778.21094     677.931     169.011 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54779.19141     585.542     185.265 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54784.17188     596.235     134.912 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54785.17969     568.387     128.611 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54786.16016     729.130     116.515 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54792.19922    1022.545     168.884 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54793.14062    1187.289     268.652 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F
+    54794.21094    1139.505     105.354 25.00  None   Landolt        FLWO    PAIRITEL                                       Friedman et al. 2015: 2015ApJS..220....9F

@@ -1,0 +1,13 @@
+Name: sn2017cbv
+Type: Ia
+Zhel: 0.003999
+Redshift_error: None
+Zcmb: None
+Ra:        218.14000
+Dec:       -44.130000
+Epoch: 2000
+E(B-V)_MW:       0.14900000
+E(B-V)_MW_Ref: Schlafly & Finkbeiner 2011, Appendix; 2011ApJ...737..103S
+Host: DLT17u </TD><TD>SN
+Nspectra:        1
+Specobs: 57822.691                      FTS                 FLOYDS-S                                         Transient                                    Name

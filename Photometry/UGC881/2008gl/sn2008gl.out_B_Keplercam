@@ -1,0 +1,17 @@
+SN: sn2008gl
+Filter: B_Keplercam
+Npoints:  13
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    54762.20703  17.274   0.021  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54763.36719  17.109   0.021  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54766.32422  16.911   0.019  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54767.28125  16.893   0.019  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54768.25391  16.909   0.021  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54775.39062  17.291   0.025  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54786.26172  18.497   0.087  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54790.26953  19.153   0.082  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54794.22656  19.429   0.102  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54800.27344  19.938   0.180  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54802.21484  19.998   0.159  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54825.14844  20.385   0.291  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H
+    54831.10156  20.263   0.190  Landolt  FLWO1.2m Keplercam        Hicken et al.: 2012ApJS..200...12H

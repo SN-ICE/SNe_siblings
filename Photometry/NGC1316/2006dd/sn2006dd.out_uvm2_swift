@@ -1,0 +1,14 @@
+SN: snsn2006dd
+Filter: uvm2_swift
+Npoints:  10
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+  53906.95   17.643000    0.108000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53928.14   16.513000    0.091000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53932.45   17.099000    0.098000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53934.43   17.348000    0.107000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53936.88   17.800000    0.143000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53939.19   18.076000    0.145000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53942.87   18.399000    0.180000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53966.84   19.362000    0.281000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53971.52   19.467000    0.299000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517
+  53979.34   19.264000    0.247000  Landolt   SWIFT    UVOT  Brown, P. J., et al. 2009, AJ, 137, 4517

@@ -1,0 +1,14 @@
+SN: sn2002cv
+Filter: H-AZT
+Npoints:           10
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52407.85000  14.920   0.020  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52408.85000  14.610   0.020  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52409.82000  14.560   0.030  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52410.86000  14.440   0.020  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52411.88000  14.340   0.010  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52423.88000  14.740   0.020  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52426.83000  14.710   0.030  Landolt            AZT             DP          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52430.86000  14.490   0.040  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52437.85000  14.410   0.030  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503
+    52465.83000  15.390   0.100  Landolt          AZT24        SWIRCAM          Elias-Rosa et al. 2007: astro-ph/0710.4503

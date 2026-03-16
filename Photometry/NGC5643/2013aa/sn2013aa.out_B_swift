@@ -1,0 +1,14 @@
+SN: sn2013aa
+Filter: B_swift
+Npoints:           10
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    56363.58820    13.246     0.029  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56373.58030    14.208     0.042  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56379.38770    14.507     0.043  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56385.60480    14.756     0.045  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56397.92610    15.021     0.050  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56425.86720    15.397     0.050  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56440.85730    15.613     0.052  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56446.63580    15.775     0.059  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56453.09650    15.811     0.061  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    56459.90950    15.956     0.066  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B

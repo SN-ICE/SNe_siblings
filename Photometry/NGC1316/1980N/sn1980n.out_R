@@ -1,0 +1,28 @@
+SN: sn1980n
+Filter: R
+Npoints: 24
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+44584.090 12.463  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44584.100 12.515  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44587.130 12.399  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44587.140 12.420  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44588.130 12.439  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44588.130 12.403  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44635.070 14.531  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44635.070 14.548  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44636.070 14.521  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44636.080 14.534  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44637.130 14.510  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44637.130 14.519  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44638.120 14.590  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44638.120 14.575  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44639.090 14.600  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44639.090 14.619  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44640.100 14.614  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44640.100 14.635  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44642.060 14.646  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44642.060 14.650  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44644.050 14.786  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44644.050 14.782  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44818.340 18.843  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44818.350 19.350  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 

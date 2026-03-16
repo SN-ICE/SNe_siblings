@@ -1,0 +1,25 @@
+SN: sn2002dj
+Filter: J-pers
+Npoints:           21
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    52439.00000  15.630   0.060  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52440.00000  15.270   0.040  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52441.10000  14.970   0.030  Landolt        ESO-NTT           SoFi             Pignata et al. 2008: astro-ph/0805.1089
+    52444.10000  14.630   0.040  Landolt        ESO-NTT           SoFi             Pignata et al. 2008: astro-ph/0805.1089
+    52446.00000  14.580   0.110  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52450.00000  14.600   0.030  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52450.00000  14.620   0.030  Landolt        ESO-NTT           SoFi             Pignata et al. 2008: astro-ph/0805.1089
+    52453.10000  14.860   0.050  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52456.00000  15.300   0.130  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52464.00000  16.300   0.090  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52467.00000  16.260   0.050  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52467.00000  16.200   0.030  Landolt        ESO-NTT           SoFi             Pignata et al. 2008: astro-ph/0805.1089
+    52470.00000  16.080   0.130  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52473.00000  15.860   0.040  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52481.00000  15.570   0.070  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52484.00000  15.630   0.050  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52487.00000  15.890   0.030  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52494.00000  16.580   0.140  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52497.00000  16.680   0.100  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52500.00000  16.890   0.120  Landolt         CTIO1m        ANDICAM             Pignata et al. 2008: astro-ph/0805.1089
+    52517.00000  18.200   0.380  Landolt        ESO-NTT           SoFi             Pignata et al. 2008: astro-ph/0805.1089

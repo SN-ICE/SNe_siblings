@@ -1,0 +1,30 @@
+SN: sn2017cbv
+Filter: V_swift
+Npoints:           26
+MJD       Mag    DMag  magsys  Telescope  Detector   Source
+    57822.56860    15.458     0.060  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57824.09700    14.236     0.049  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57826.25140    13.541     0.044  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57832.02720    12.212     0.040  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57832.62960    12.081     0.040  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57838.73820    11.657     0.029  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57848.63220    11.722     0.029  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57850.56800    11.801     0.029  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57852.49020    11.891     0.029  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57854.02990    11.994     0.029  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57856.73860    12.145     0.030  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57858.47010    12.250     0.030  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57862.18490    12.452     0.030  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57864.31210    12.570     0.031  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57866.11700    12.664     0.031  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57878.86750    13.459     0.036  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57884.24770    13.533     0.037  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57888.37480    13.686     0.038  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57904.43930    14.072     0.048  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57918.35560    14.548     0.055  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57935.47210    14.949     0.076  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57937.98870    15.017     0.084  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57938.33560    14.954     0.063  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57949.26460    15.320     0.071  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57953.33940    15.356     0.076  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B
+    57960.54330    15.439     0.064  Landolt          Swift           UVOT            Brown et al. (2014): 2014Ap&SS.354...89B

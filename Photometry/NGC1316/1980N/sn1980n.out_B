@@ -1,0 +1,48 @@
+SN: sn1980n
+Filter: B
+Npoints: 44
+MJD       Mag    DMag  magsys  Telescope  Detector   Source                             
+44584.090 12.505  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44584.100 12.482  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44586.140 12.547  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44586.140 12.523  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44586.170 12.520  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44586.170 12.495  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44586.180 12.498  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44587.130 12.505  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44587.140 12.473  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44588.130 12.512  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44588.130 12.545  None Landolt CTIO0.4m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44590.100 12.720  None Landolt Koorneef1980    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44595.090 13.250  None Landolt Koorneef1980    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44597.100 13.370  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44598.080 13.450  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44599.080 13.640  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44603.100 14.110  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44604.190 14.240  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44605.060 14.330  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44606.120 14.450  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44607.110 14.520  None Landolt Olszewski1982    UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44634.050 15.762  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44634.050 15.811  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44634.060 15.749  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44634.060 15.786  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44634.070 15.804  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44635.070 15.744  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44635.070 15.787  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44636.070 15.698  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44636.080 15.810  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44637.130 15.786  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44637.130 15.732  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44638.120 15.762  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44638.120 15.773  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44639.090 15.812  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44639.090 15.776  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44640.100 15.748  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44640.100 15.795  None Landolt CTIO1.5m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44642.060 15.721  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44642.060 15.751  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44644.050 15.813  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44644.050 15.884  None Landolt CTIO0.9m   UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44818.340 18.939  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 
+44818.350 19.673  None Landolt CTIO4m     UNKNOWN    Hamuy et al. : 1991AJ....102..208H 

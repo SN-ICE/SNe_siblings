@@ -1,0 +1,21 @@
+Name: sn2002bo
+Type: SNIa
+Zhel:     0.0042400000
+Redshift_error:    4.7000000e-05
+Zcmb:     0.0052930000
+Ra:        154.52713
+Dec:        21.828250
+Epoch: 2000
+E(B-V)_MW: 0.0216000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 3190
+Host_type: SA(s)a pec edge-on
+Distance(m-M):        31.860000
+Distance_error(m-M):       0.27000000
+Distance_method: NED
+Offset(deg):     0.0052808157
+Major_diameter(arcmin):        4.4000000
+Minor_diameter(arcmin):        1.5000000
+E(B-V)_MW_ERR: 0.000200000
+Host_ra:       154.52347
+Host_dec:       21.832295

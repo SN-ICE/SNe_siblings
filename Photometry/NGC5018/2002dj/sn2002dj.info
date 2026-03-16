@@ -1,0 +1,32 @@
+Name: sn2002dj
+Type: SNIa
+Zhel:     0.0093930000
+Redshift_error:    3.0000000e-06
+Zcmb:      0.010443000
+Ra:        198.25142
+Dec:       -19.519083
+Epoch: 2000
+E(B-V)_MW: 0.0816000
+E(B-V)_MW_REF:  Schlafly & Finkbeiner 2011 (ApJ 737, 103)
+Host: NGC 5018
+Host_type: E3:
+Distance(m-M):        32.870000
+Distance_error(m-M):       0.36000000
+Distance_method: NED
+Offset(deg):     0.0028639012
+Major_diameter(arcmin):        3.3000000
+Minor_diameter(arcmin):        2.5000000
+Nspectra:           10
+Specobs: 52439.102                 DAN1.54m                    DFOSC                                    DAN1.54m/DFOSC    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52440.102                      NTT                     EMMI                                          NTT/EMMI    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52441.000                 DAN1.54m                    DFOSC                                    DAN1.54m/DFOSC    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52441.102                      NTT                     SofI                                          NTT/SofI    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52442.000                 DAN1.54m                    DFOSC                                    DAN1.54m/DFOSC    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52444.000                 DAN1.54m                    DFOSC                                    DAN1.54m/DFOSC    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52444.102                      NTT                     SofI                                          NTT/SofI    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52446.000                 DAN1.54m                    DFOSC                                    DAN1.54m/DFOSC    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52447.000                 DAN1.54m                    DFOSC                                    DAN1.54m/DFOSC    Pignata et al. : 2008arXiv0805.1089P
+Specobs: 52450.000                      NTT                     SofI                                          NTT/SofI    Pignata et al. : 2008arXiv0805.1089P
+E(B-V)_MW_ERR: 0.000900000
+Host_ra:       198.25430
+Host_dec:      -19.518193
