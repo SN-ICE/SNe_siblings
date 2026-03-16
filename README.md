@@ -39,7 +39,7 @@ Each supernova has its own subdirectory containing the raw templates, background
 
 - Python 3
 - [SNooPy](https://csp.obs.carnegiescience.edu/data/snpy)
-- [ImageMatch]([https://github.com/obscode/imagematch](https://csp.obs.carnegiescience.edu/data/snpy))
+- [ImageMatch](https://csp.obs.carnegiescience.edu/data/snpy)
 - Standard astronomical Python stack: `astropy`, `numpy`, `matplotlib`
 
 > **Note:** FITS template images are stored using [Git LFS](https://git-lfs.github.com/). Make sure you have Git LFS installed before cloning:
